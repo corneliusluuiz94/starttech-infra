@@ -31,6 +31,10 @@ This design solves two classic SPA deployment problems:
    bucket (`S3-Frontend`) and the backend ALB (`ALB-Backend`) over HTTPS, so the
    frontend can call `/api/v1/...` with relative paths and never hit an `http://` URL.
 
+### Repository and pipeline architecture
+
+![Repository and pipeline architecture](docs/repo-pipeline-architecture.svg)
+
 ## Directory Structure
 
 ```
